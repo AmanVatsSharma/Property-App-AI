@@ -1,6 +1,6 @@
 # mobile
 
-Native iOS/Android application for UrbanNest.ai (Property-App-AI), built with Expo, React Native, NativeWind (Tailwind), and TypeScript.
+Native iOS/Android application for Konkreet.ai (Property-App-AI), built with Expo, React Native, NativeWind (Tailwind), and TypeScript.
 
 ## Purpose
 
@@ -23,7 +23,7 @@ Native iOS/Android application for UrbanNest.ai (Property-App-AI), built with Ex
 
 ## Key files
 
-- `app/_layout.tsx` — Root layout; global CSS import; UrbanNest dark theme; Stack (tabs + property + modal).
+- `app/_layout.tsx` — Root layout; global CSS import; Konkreet dark theme; Stack (tabs + property + modal).
 - `app/(tabs)/_layout.tsx` — Tab bar (Home, Search, Post, More).
 - `app/(tabs)/index.tsx` — Landing.
 - `app/(tabs)/search.tsx` — Search and property list.

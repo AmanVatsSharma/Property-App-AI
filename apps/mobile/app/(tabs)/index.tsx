@@ -1,7 +1,7 @@
 /**
  * @file index.tsx
  * @module app/(tabs)
- * @description Landing / Home screen — UrbanNest.ai
+ * @description Landing / Home screen — Konkreet.ai
  * @author BharatERP
  * @created 2025-03-10
  */
@@ -39,7 +39,7 @@ export default function HomeScreen() {
             <Text className="text-white/80">Live Richer.</Text>
           </Text>
           <Text className="text-text-muted text-base leading-6 mb-6">
-            UrbanNest.ai is powered by AI that understands what you want. Verified listings, real price intelligence, and neighbourhood insights across 340+ Indian cities.
+            Konkreet.ai is powered by AI that understands what you want. Verified listings, real price intelligence, and neighbourhood insights across 340+ Indian cities.
           </Text>
 
           {/* Search card */}

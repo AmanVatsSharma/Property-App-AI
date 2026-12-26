@@ -1,7 +1,7 @@
 /**
  * @file page.tsx
  * @module app
- * @description Landing page — UrbanNest.ai
+ * @description Landing page — Konkreet.ai
  * @author BharatERP
  * @created 2025-03-10
  */

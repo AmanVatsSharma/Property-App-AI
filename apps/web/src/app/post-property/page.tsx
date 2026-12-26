@@ -13,7 +13,7 @@ import PostPropertyForm from "@/components/post-property/PostPropertyForm";
 import { DEMO_IMAGES } from "@/lib/demo-images";
 
 export const metadata: Metadata = {
-  title: "Post Property Free — UrbanNest.ai",
+  title: "Post Property Free — Konkreet.ai",
   description: "Post your property. Reach millions of verified buyers. 100% free for owners.",
 };
 
@@ -21,17 +21,25 @@ export default function PostPropertyPage() {
   return (
     <div className="page-wrap">
       <div className="post-hero">
+        <div className="post-hero-bg" aria-hidden>
+          <Image src={DEMO_IMAGES.marketing.postHero} alt="" fill priority sizes="100vw" className="post-hero-bg-img" />
+        </div>
         <div className="post-hero-content">
           <span className="badge badge-teal" style={{ marginBottom: 16 }}>✦ 100% Free for Owners</span>
           <h1 className="h1" style={{ marginBottom: 16 }}>Post Your Property.<br /><em className="teal">Reach Millions.</em></h1>
-          <p style={{ fontSize: 18, color: "var(--text-muted)", lineHeight: 1.65, fontWeight: 300, maxWidth: 500, marginBottom: 32 }}>2.4 million active buyers on UrbanNest.ai. Verified leads. AI-matched to your property. Zero spam.</p>
-          <div style={{ display: "flex", gap: 12 }}>
-            <Link href="#post-form"><button type="button" className="btn-primary lg">Post Property Free →</button></Link>
-            <button type="button" className="btn-outline lg" style={{ padding: "15px 28px" }}>View Pricing Plans</button>
+          <p className="post-hero-lead">2.4 million active buyers on Konkreet.ai. Verified leads. AI-matched to your property. Zero spam.</p>
+          <div className="post-hero-btn-row">
+            <Link href="#post-form" className="post-hero-btn-link"><button type="button" className="btn-primary lg">Post Property Free →</button></Link>
+            <button type="button" className="btn-outline lg post-hero-outline">View Pricing Plans</button>
           </div>
         </div>
-        <div className="post-hero-img-wrap">
-          <Image src={DEMO_IMAGES.properties["brigade-cornerstone-utopia"].cover} alt="" fill className="post-hero-img-img" sizes="320px" />
+        <div className="post-hero-img-card" aria-hidden>
+          <Image src={DEMO_IMAGES.properties["brigade-cornerstone-utopia"].cover} alt="" fill className="post-hero-img-card-img" sizes="420px" />
+          <div className="post-hero-img-overlay">
+            <div className="post-hero-img-tag-price">₹1.8 Cr</div>
+            <div className="post-hero-img-tag-loc">Brigade Cornerstone Utopia</div>
+            <div className="post-hero-img-tag-badge">✦ 37 leads in 48 hrs</div>
+          </div>
         </div>
       </div>
 

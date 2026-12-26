@@ -1,6 +1,6 @@
-# UrbanNest.ai — Next.js App
+# Konkreet.ai — Next.js App
 
-This is the Next.js conversion of the UrbanNest.ai static site. The original HTML, CSS, and JS files remain in the parent directory for reference.
+This is the Next.js conversion of the Konkreet.ai static site. The original HTML, CSS, and JS files remain in the parent directory for reference.
 
 ## Run locally
 
@@ -17,7 +17,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Theme
 
-Light/dark theme switching is powered by **next-themes** (class-based on `html`). Use the sun/moon toggle in the nav to switch; preference is persisted in `localStorage` under `urbannest-theme`.
+Light/dark theme switching is powered by **next-themes** (class-based on `html`). Use the sun/moon toggle in the nav to switch; preference is persisted in `localStorage` under `konkreet-theme`.
 
 ## Responsive
 

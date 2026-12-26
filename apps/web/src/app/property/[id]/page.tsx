@@ -19,9 +19,9 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params;
   const property = await getPropertyById(id);
-  if (!property) return { title: "Property — UrbanNest.ai" };
+  if (!property) return { title: "Property — Konkreet.ai" };
   return {
-    title: `${property.title} — UrbanNest.ai`,
+    title: `${property.title} — Konkreet.ai`,
     description: `${property.address} · ${property.price}`,
   };
 }

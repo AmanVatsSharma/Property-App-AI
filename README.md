@@ -1,6 +1,6 @@
-# Property-App-AI (UrbanNest.ai)
+# Property-App-AI (Konkreet.ai)
 
-Nx monorepo for the UrbanNest.ai property platform. **Web** app in `apps/web` (Next.js). **Native mobile** app in `apps/mobile` (Expo + React Native + NativeWind).
+Nx monorepo for the Konkreet.ai property platform. **Web** app in `apps/web` (Next.js). **Native mobile** app in `apps/mobile` (Expo + React Native + NativeWind).
 
 ## Prerequisites
 
@@ -38,7 +38,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Structure
 
-- **apps/web** — Next.js 16 app (UrbanNest.ai web). See [apps/web/README.md](apps/web/README.md).
+- **apps/web** — Next.js 16 app (Konkreet.ai web). See [apps/web/README.md](apps/web/README.md).
 - **apps/mobile** — Expo (React Native) app with NativeWind. See [apps/mobile/README.md](apps/mobile/README.md).
 - **libs/shared** — Shared design tokens and types for web and mobile.
 - **HTML/** — Original static HTML; reference only.

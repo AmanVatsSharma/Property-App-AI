@@ -44,7 +44,7 @@ export default function RootLayout() {
   return <RootLayoutNav />;
 }
 
-const UrbanNestDarkTheme = {
+const KonkreetDarkTheme = {
   ...DarkTheme,
   colors: {
     ...DarkTheme.colors,
@@ -58,7 +58,7 @@ const UrbanNestDarkTheme = {
 
 function RootLayoutNav() {
   return (
-    <ThemeProvider value={UrbanNestDarkTheme}>
+    <ThemeProvider value={KonkreetDarkTheme}>
       <Stack
         screenOptions={{
           headerStyle: { backgroundColor: '#080c14' },

@@ -75,7 +75,7 @@ export default function Nav() {
         <Link href="/" className="logo" onClick={closeMenu}>
           <div className="logo-icon">🏙️</div>
           <span className="logo-text">
-            UrbanNest<span className="ai">.ai</span>
+            Konkreet<span className="ai">.ai</span>
           </span>
         </Link>
         <div className="nav-pills">

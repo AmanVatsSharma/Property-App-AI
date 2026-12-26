@@ -31,9 +31,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "UrbanNest.ai — India's Smartest Real Estate Platform",
+  title: "Konkreet.ai — India's Smartest Real Estate Platform",
   description:
-    "AI-powered property search, price intelligence and neighbourhood scoring across 340+ Indian cities.",
+    "Konkreet is AI-powered property search, price intelligence and neighbourhood scoring across 340+ Indian cities.",
 };
 
 export const viewport: Viewport = {
