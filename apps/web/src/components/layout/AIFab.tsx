@@ -12,7 +12,7 @@ export default function AIFab() {
       <button
         type="button"
         className="ai-fab-btn"
-        title="Ask UrbanNest AI"
+        title="Ask Konkreet AI"
         aria-label="Open AI assistant"
       >
         🤖

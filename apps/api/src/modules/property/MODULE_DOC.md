@@ -1,6 +1,6 @@
 # Module: property
 
-**Short:** Property CRUD and search for UrbanNest.ai.
+**Short:** Property CRUD and search for Konkreet.ai.
 
 **Purpose:** Manage property listings: list with filters, get by id, create, update, delete. Aligns with frontend search/detail and post-property flows.
 

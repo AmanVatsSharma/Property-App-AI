@@ -15,7 +15,7 @@ const EMICalculatorClient = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "EMI Calculator — UrbanNest.ai",
+  title: "EMI Calculator — Konkreet.ai",
   description: "Calculate your monthly EMI, compare bank rates, and check loan eligibility.",
 };
 

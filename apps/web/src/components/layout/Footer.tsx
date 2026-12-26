@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="logo flex items-center gap-2">
             <div className="logo-icon">🏙️</div>
             <span className="logo-text">
-              UrbanNest<span className="ai">.ai</span>
+              Konkreet<span className="ai">.ai</span>
             </span>
           </div>
           <p className="footer-desc">
@@ -71,7 +71,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2025 UrbanNest Technologies Pvt. Ltd. · DPIIT Recognised</span>
+        <span>© 2026 Konkreet Technologies Pvt. Ltd. · DPIIT Recognised</span>
         <span>
           Built with <span className="teal">AI ✦</span> in India 🇮🇳
         </span>

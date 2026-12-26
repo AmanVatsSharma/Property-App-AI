@@ -22,7 +22,7 @@ export default function PostPropertyScreen() {
             <Text className="text-teal">Reach Millions.</Text>
           </Text>
           <Text className="text-text-muted text-base leading-6 mb-6 max-w-md">
-            2.4 million active buyers on UrbanNest.ai. Verified leads. AI-matched to your property.
+            2.4 million active buyers on Konkreet.ai. Verified leads. AI-matched to your property.
           </Text>
           <Pressable className="bg-teal py-3 px-5 rounded-xl self-start">
             <Text className="text-night font-bold">Post Property Free →</Text>

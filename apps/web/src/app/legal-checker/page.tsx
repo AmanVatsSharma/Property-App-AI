@@ -9,7 +9,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Legal Checker & RERA — UrbanNest.ai",
+  title: "Legal Checker & RERA — Konkreet.ai",
   description: "Verify RERA status, check legal documents, and ensure compliance.",
 };
 
@@ -21,13 +21,13 @@ export default function LegalCheckerPage() {
         <h1 className="h1">Legal Checker & <em className="teal">RERA</em></h1>
         <p className="sub">Verify project RERA status, run document checks, and get a clear legal risk score before you buy.</p>
       </div>
-      <div style={{ padding: "40px 52px", display: "grid", gridTemplateColumns: "1fr 380px", gap: 32 }}>
+      <div className="legal-layout">
         <div>
-          <div className="card" style={{ padding: 28, marginBottom: 24 }}>
+          <div className="card legal-card">
             <h3 className="h3" style={{ marginBottom: 16 }}>RERA Project Search</h3>
             <p style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 16 }}>Enter project name or RERA registration number to verify status</p>
-            <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
-              <input type="text" className="input" placeholder="e.g. Sobha City Vista or HRERA-PKL-..." style={{ flex: 1 }} />
+            <div className="legal-search-row">
+              <input type="text" className="input" placeholder="e.g. Sobha City Vista or HRERA-PKL-..." />
               <button type="button" className="btn-primary">Search</button>
             </div>
           </div>

@@ -97,7 +97,7 @@ export default function LandingPage() {
             <span className="line-outline">Live Richer.</span>
           </h1>
           <p className="hero-sub">
-            UrbanNest.ai is powered by advanced AI that understands what you actually want — not just keywords. Get verified listings, real price intelligence, and neighbourhood insights across 340+ Indian cities.
+            Konkreet.ai is powered by advanced AI that understands what you actually want — not just keywords. Get verified listings, real price intelligence, and neighbourhood insights across 340+ Indian cities.
           </p>
           <div className="search-mega">
             <div className="search-card">
@@ -177,7 +177,7 @@ export default function LandingPage() {
 
       <section className="city-section reveal">
         <div className="sec-eyebrow">Explore by City</div>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
+        <div className="city-head-row">
           <h2 className="sec-title">India&apos;s Hottest<br />Real Estate <em>Markets</em></h2>
           <Link href="/search" className="view-all-link">All 340+ cities →</Link>
         </div>
@@ -319,7 +319,7 @@ export default function LandingPage() {
         <div className="reveal">
           <div className="sec-eyebrow">AI Property Score</div>
           <h2 className="sec-title">Know <em>Exactly</em><br />What You&apos;re<br />Buying</h2>
-          <p className="sec-sub">Every property on UrbanNest.ai gets a comprehensive AI analysis across 14 dimensions — so you can make data-driven decisions with complete confidence.</p>
+          <p className="sec-sub">Every property on Konkreet.ai gets a comprehensive AI analysis across 14 dimensions — so you can make data-driven decisions with complete confidence.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: 12, marginTop: 32 }}>
             {["Livability, safety, appreciation potential scored", "Legal clarity & RERA compliance checked", "Neighbourhood quality, schools, hospitals mapped", "Fair market price validated against 10M+ data points"].map((text, i) => (
               <div key={i} style={{ display: "flex", gap: 10, alignItems: "center", fontSize: 14, color: "var(--text-muted)" }}>
@@ -366,7 +366,7 @@ export default function LandingPage() {
 
       <section className="ai-features-section">
         <div className="reveal">
-          <div className="sec-eyebrow">Why UrbanNest.ai</div>
+          <div className="sec-eyebrow">Why Konkreet.ai</div>
           <h2 className="sec-title">AI That <em>Actually</em><br />Works For You</h2>
           <p className="sec-sub">We&apos;ve rebuilt real estate from first principles — every feature is designed around how people actually search, decide and buy homes in India.</p>
         </div>
@@ -465,13 +465,13 @@ export default function LandingPage() {
       <section className="testimonials-section">
         <div className="reveal">
           <div className="sec-eyebrow">Real Stories</div>
-          <h2 className="sec-title">They Found Their<br />Home with <em>UrbanNest.ai</em></h2>
+          <h2 className="sec-title">They Found Their<br />Home with <em>Konkreet.ai</em></h2>
         </div>
         <div className="testi-grid">
           {[
             { quote: "\"The AI search is genuinely magical. I typed a paragraph describing my dream home and it showed me exactly what I wanted. Bought in 3 weeks.\"", savings: "💰 Saved ₹14 lakhs via AI Price Check", name: "Priya Sharma", detail: "Bought 3BHK in Sector 62, Noida · ₹1.1 Cr", avatarIndex: 0 },
             { quote: "\"The Price Intelligence feature saved me ₹8 lakhs. It told me the asking price was 12% above market — I negotiated down and got the deal.\"", savings: "💰 Saved ₹8 lakhs via Negotiation Coach", name: "Arjun Mehta", detail: "Bought 2BHK in Baner, Pune · ₹76 L", avatarIndex: 1 },
-            { quote: "\"As a first-time buyer moving from Delhi to Bangalore, UrbanNest's neighbourhood AI scores helped me pick the perfect locality risk-free.\"", savings: "🏠 Found ideal home in 11 days", name: "Ananya Singh", detail: "Rented in Koramangala, Bangalore · ₹38K/mo", avatarIndex: 2 },
+            { quote: "\"As a first-time buyer moving from Delhi to Bangalore, Konkreet's neighbourhood AI scores helped me pick the perfect locality risk-free.\"", savings: "🏠 Found ideal home in 11 days", name: "Ananya Singh", detail: "Rented in Koramangala, Bangalore · ₹38K/mo", avatarIndex: 2 },
           ].map((t) => (
             <div key={t.name} className="testi-card reveal">
               <div className="testi-stars">{[1,2,3,4,5].map((i) => <span key={i} className="star">★</span>)}</div>
@@ -544,7 +544,7 @@ export default function LandingPage() {
         <div className="app-cta reveal">
           <div className="sec-eyebrow">Mobile App</div>
           <h2 className="sec-title">Your Pocket<br /><em>Real Estate</em><br />Advisor</h2>
-          <p className="sec-sub" style={{ marginTop: 14 }}>All of UrbanNest.ai&apos;s power in your palm. Search, save, compare and consult your AI Copilot anytime, anywhere.</p>
+          <p className="sec-sub" style={{ marginTop: 14 }}>All of Konkreet.ai&apos;s power in your palm. Search, save, compare and consult your AI Copilot anytime, anywhere.</p>
           <div className="app-features">
             {["Instant AI property scoring on the go", "Price alerts for saved localities", "Virtual tours & 3D walkthroughs", "Offline neighbourhood maps", "Push alerts when new listings match"].map((f) => (
               <div key={f} className="app-feat">{f}</div>
@@ -560,7 +560,7 @@ export default function LandingPage() {
       <section className="cta-section">
         <div className="sec-eyebrow">Get Started Today</div>
         <h2>Your Dream Home<br />is One <em>Smart Search</em> Away</h2>
-        <p>Join 1.2 lakh+ families who found their perfect property with UrbanNest.ai. Free forever — no hidden charges.</p>
+        <p>Join 1.2 lakh+ families who found their perfect property with Konkreet.ai. Free forever — no hidden charges.</p>
         <div className="cta-btns">
           <Link href="/search" className="btn-cta-primary">Start Your AI Search — Free →</Link>
           <Link href="/post-property" className="btn-cta-outline">Post Property Free</Link>

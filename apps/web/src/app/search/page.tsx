@@ -10,7 +10,7 @@ import type { Metadata } from "next";
 import SearchPageClient from "@/components/search/SearchPageClient";
 
 export const metadata: Metadata = {
-  title: "Search Properties — UrbanNest.ai",
+  title: "Search Properties — Konkreet.ai",
   description: "Search properties with AI. Buy, rent, new projects across 340+ Indian cities.",
 };
 
