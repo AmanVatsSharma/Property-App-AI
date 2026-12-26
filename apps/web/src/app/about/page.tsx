@@ -7,6 +7,8 @@
  */
 
 import type { Metadata } from "next";
+import Image from "next/image";
+import { DEMO_IMAGES, avatarGradient, initials } from "@/lib/demo-images";
 
 export const metadata: Metadata = {
   title: "About Us & Investors — Konkreet.ai",
@@ -17,6 +19,9 @@ export default function AboutPage() {
   return (
     <div className="page-wrap">
       <div className="about-hero">
+        <div className="about-hero-bg" aria-hidden>
+          <Image src={DEMO_IMAGES.marketing.aboutHero} alt="" fill priority sizes="100vw" className="about-hero-img" />
+        </div>
         <div className="hero-glow" />
         <div className="about-hero-content">
           <span className="badge badge-teal" style={{ marginBottom: 20 }}>DPIIT Recognised Startup · Est. 2024</span>
@@ -70,13 +75,15 @@ export default function AboutPage() {
         <h2 className="h2">Built by People Who&apos;ve<br /><em className="teal">Lived the Problem</em></h2>
         <div className="team-grid">
           {[
-            { name: "Rahul Agarwal", role: "Co-Founder & CEO", prev: "Ex-Zillow, IIT Delhi · 12 yrs PropTech", avatar: "👨‍💼", bg: "linear-gradient(135deg,rgba(0,212,170,0.2),rgba(0,168,132,0.1))" },
-            { name: "Priya Menon", role: "Co-Founder & CTO", prev: "Ex-Google AI, IIT Bombay · ML Expert", avatar: "👩‍💻", bg: "linear-gradient(135deg,rgba(255,107,74,0.2),rgba(255,80,50,0.1))" },
-            { name: "Arjun Khanna", role: "VP — Product", prev: "Ex-NoBroker, ISB Hyderabad", avatar: "👨‍🔬", bg: "linear-gradient(135deg,rgba(245,200,66,0.2),rgba(220,175,40,0.1))" },
-            { name: "Kavya Reddy", role: "VP — Growth", prev: "Ex-Housing.com, IIM Ahmedabad", avatar: "👩‍💼", bg: "linear-gradient(135deg,rgba(74,222,128,0.2),rgba(50,200,100,0.1))" },
+            { name: "Rahul Agarwal", role: "Co-Founder & CEO", prev: "Ex-Zillow, IIT Delhi · 12 yrs PropTech" },
+            { name: "Priya Menon", role: "Co-Founder & CTO", prev: "Ex-Google AI, IIT Bombay · ML Expert" },
+            { name: "Arjun Khanna", role: "VP — Product", prev: "Ex-NoBroker, ISB Hyderabad" },
+            { name: "Kavya Reddy", role: "VP — Growth", prev: "Ex-Housing.com, IIM Ahmedabad" },
           ].map((t) => (
             <div key={t.name} className="team-card reveal">
-              <div className="team-avatar" style={{ background: t.bg }}>{t.avatar}</div>
+              <div className="team-avatar team-avatar-initial" style={{ background: avatarGradient(t.name) }}>
+                <span>{initials(t.name)}</span>
+              </div>
               <div className="team-name">{t.name}</div>
               <div className="team-role">{t.role}</div>
               <div className="team-prev">{t.prev}</div>
